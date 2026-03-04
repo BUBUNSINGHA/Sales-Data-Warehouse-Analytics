@@ -1,0 +1,46 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "SalesDashboard",
+            "request": "launch",
+            "mainClass": "analytics.SalesDashboard",
+            "projectName": "SalesBI_Dashboard_a1ccca09"
+        },
+        {
+            "type": "java",
+            "name": "SalesAnalytics",
+            "request": "launch",
+            "mainClass": "analytics.SalesAnalytics",
+            "projectName": "SalesBI_Dashboard_a1ccca09"
+        },
+        {
+            "type": "java",
+            "name": "ImportProduct",
+            "request": "launch",
+            "mainClass": "etl.ImportProduct",
+            "projectName": "SalesBI_Dashboard_a1ccca09"
+        },
+        {
+            "type": "java",
+            "name": "ImportCustomer",
+            "request": "launch",
+            "mainClass": "etl.ImportCustomer",
+            "projectName": "SalesBI_Dashboard_a1ccca09"
+        },
+        {
+            "type": "java",
+            "name": "DBConnection",
+            "request": "launch",
+            "mainClass": "database.DBConnection",
+            "projectName": "SalesBI_Dashboard_a1ccca09"
+        },
+        {
+            "name": "Launch Chrome",
+            "request": "launch",
+            "type": "chrome",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}

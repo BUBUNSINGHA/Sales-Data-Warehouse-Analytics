@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sales Dashboard</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>Sales Analytics Dashboard</h1>
+
+<canvas id="salesChart" width="400" height="200"></canvas>
+
+<script>
+
+const ctx = document.getElementById('salesChart');
+
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: ['Jan', 'Feb', 'Mar', 'Apr'],
+        datasets: [{
+            label: 'Monthly Sales',
+            data: [80000, 50000, 10000, 6000],
+        }]
+    }
+});
+
+</script>
+
+</body>
+</html>
